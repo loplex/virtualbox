@@ -536,7 +536,6 @@ int Console::i_configConstructorInner(PUVM pUVM, PVM pVM, PCVMMR3VTABLE pVMM, Au
     return VERR_PLATFORM_ARCH_NOT_SUPPORTED;
 }
 
-
 /**
  * Configures an audio driver via CFGM by getting (optional) values from extra data.
  *
